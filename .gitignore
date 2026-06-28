@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+
+# Local env files (but keep the example template)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+.DS_Store
+audit.log
+
+# stray bundler temp files (we build with tsc; safe to delete locally)
+tsup.config.bundled_*.mjs
+tsup.config.ts
